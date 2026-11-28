@@ -1,0 +1,21 @@
+# Manoranjan Kumar
+
+> Full-stack software developer (TypeScript, Node.js, Hono, NestJS, Next.js) with 4+ years building web, mobile and desktop business applications. Currently at MMI Softwares building Oilex, a petrol-station ERP used by ~500 fuel stations, and a real-estate CRM that captures ~1,000 leads per day.
+
+Based in India. Open to full-stack and product-engineering roles. Deploys his own work with Docker, Terraform, Cloudflare and AWS. Contact by email: manoranjankumar8051@gmail.com.
+
+## Profile
+
+- [Resume (Markdown)](https://manorjn.github.io/website/resume.md): full CV with experience, projects, skills and education
+- [Resume (PDF)](https://drive.google.com/file/d/1acPUaBuZSNQNHzZwx_LSoozFQymQoCoi/view): one-page printable resume
+- [Portfolio home](https://manorjn.github.io/website/): human-facing site with the same content
+
+## Links
+
+- [GitHub](https://github.com/manorjn): code and older side projects
+- [LinkedIn](https://www.linkedin.com/in/manoranjan01): professional profile
+- [onlinecakebhejo.com](https://onlinecakebhejo.com): live e-commerce product whose backend he built
+
+## Optional
+
+- [Research notes behind this site's design](https://github.com/manorjn/website/blob/main/docs/research/agentic-portfolio.md)

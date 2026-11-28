@@ -1,409 +1,301 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="utf-8"/>
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Home</title>
-    <link rel="icon" href="./img/icon.png" type="image/gif" sizes="16x16" />
-    <!-- <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ"
-      crossorigin="anonymous"
-    /> -->
+    <title>Manoranjan Kumar · Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Manoranjan Kumar — full-stack TypeScript developer building ERP, CRM, e-commerce and offline-first POS systems with Hono, NestJS, Next.js, Docker, Terraform and Cloudflare."
+    />
+    <meta name="theme-color" content="#0b0d10" />
+    <link rel="canonical" href="https://manorjn.github.io/website/" />
+    <link rel="icon" href="./img/icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" />
+    <link rel="alternate" type="text/markdown" href="./resume.md" title="Resume (Markdown)" />
 
-    <link rel="stylesheet" href="./css/style.css" />
-    <link rel="stylesheet" href="./css/utility.css" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Manoranjan Kumar · Full-Stack Developer" />
+    <meta property="og:description" content="TypeScript systems from ERP backends to offline-first desktop POS. ~500 fuel stations on Oilex." />
+    <meta property="og:url" content="https://manorjn.github.io/website/" />
+    <meta property="og:image" content="https://manorjn.github.io/website/img/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://unicons.iconscout.com/release/v4.0.0/css/line.css"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
     />
+    <link rel="stylesheet" href="./css/style.css" />
 
-    <script
-      src="https://kit.fontawesome.com/53fb958445.js"
-      crossorigin="anonymous"
-    ></script> 
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://manorjn.github.io/website/",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Manoranjan Kumar",
+          "jobTitle": "Full-Stack Software Developer",
+          "description": "Full-stack TypeScript developer with 4+ years building web, mobile and desktop applications.",
+          "image": "https://manorjn.github.io/website/img/manoranjan.webp",
+          "email": "mailto:manoranjankumar8051@gmail.com",
+          "worksFor": { "@type": "Organization", "name": "MMI Softwares Pvt. Ltd." },
+          "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "KIIT University" },
+            { "@type": "CollegeOrUniversity", "name": "University of Technology, Jaipur" }
+          ],
+          "knowsAbout": ["TypeScript", "Node.js", "Hono", "NestJS", "Next.js", "React", "React Native", "Electron", "PostgreSQL", "Prisma", "Docker", "Terraform", "Cloudflare", "AWS"],
+          "sameAs": ["https://github.com/manorjn", "https://www.linkedin.com/in/manoranjan01"]
+        }
+      }
+    </script>
   </head>
 
   <body>
-    <nav class="navbar txt-purple">
-      <div class="container">
-        <h1 class="logo">
-          <a href="/"><b>Manoranjan</b></a>
-        </h1>
-        
-        <ul class="nav-items">
-          <li class="nav-item"><a href="/">Home</a></li>
-          <li class="nav-item"><a href="#aboutUs">About</a></li>
-          <!-- <li class="nav-item">
-            <a href="./blog.html">Bolg</a>
-          </li> -->
-          <li class="nav-item"><a href="#contactUs">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-    <header class="header m-width">
-      <div class="left-header">
-        <div>
-          <h1 class="txt-dark">
-            Hi,<br />My self
-            <span class="txt-purple">Manoranjan</span>
-          </h1>
-        </div>
-        <h2 class="txt-dark">
-          <span>I am a </span><span id="element" class="txt-purple"></span>
-        </h2>
+    <a class="skip" href="#main">Skip to content</a>
 
-        <div class="header-btn">
-          <a
-            class="btn btn-anchor"
-            target="_blank"
-            href="https://drive.google.com/file/d/1acPUaBuZSNQNHzZwx_LSoozFQymQoCoi/view"
-            >Resume</a
-          >
-          <a class="btn btn-anchor" href="#contactUs">contact</a>
-        </div>
-      </div>
-
-      <!-- <div class="right-header"><img src="./img/img1.jpg" alt="" /></div> -->
-      <div class="right-header">
-        <img
-          src="./img/Untitled_design_page-0001-removebg-preview.png"
-          alt=""
-        />
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="logo mono" href="#top" aria-label="Manoranjan Kumar, home">
+          <span class="prompt">~/</span>manoranjan<span class="caret" aria-hidden="true"></span>
+        </a>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#work">work</a></li>
+            <li><a href="#projects">projects</a></li>
+            <li><a href="#stack">stack</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#contact">contact</a></li>
+          </ul>
+        </nav>
+        <button class="kbd-btn mono" type="button" id="palette-open" aria-haspopup="dialog">
+          <span>Search</span><kbd>⌘K</kbd>
+        </button>
       </div>
     </header>
 
-    <!-- ################# ABOUT SECTION ################################# -->
-    <section id="aboutUs">
-      <div class="m-width about-container">
-        <div class="left-about">
-          <img src="./img/about-image.png" alt="" />
-        </div>
-
-        <div class="right-about">
-          <h1 class="text-lg txt-dark">About Me</h1>
-          <p class="txt-dark">
-            Hello, I'm <span class="txt-purple"><b>Manoranjan kumar</b></span
-            >, a dedicated and passionate web developer with a drive to create
-            innovative and user-friendly online experiences. Currently, I am on
-            an exciting journey towards furthering my knowledge and skills by
-            pursuing a Master's degree at Kalinga University.
+    <main id="main">
+      <!-- ============ HERO ============ -->
+      <section class="hero wrap" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="status mono"><span class="dot" aria-hidden="true"></span> shipping Oilex @ MMI Softwares</p>
+          <h1 id="hero-title">Manoranjan Kumar</h1>
+          <p class="lede">
+            Full-stack developer building <strong>TypeScript systems that run real businesses</strong>:
+            a fuel-station ERP, a lead-capturing CRM, e-commerce and an offline-first desktop POS.
           </p>
-          <div class="about-link">
-            <a class="txt-sm" id="skills" onclick="skillsFunction()" href="#"
-              >Skills</a
-            >
-            <a class="txt-sm" id="experiences" onclick="expFunction()" href="#"
-              >Experience</a
-            >
-            <a class="txt-sm" id="education" onclick="eduFunction()" href="#"
-              >Education</a
-            >
+          <div class="cta">
+            <a class="btn btn-primary" href="https://drive.google.com/file/d/1acPUaBuZSNQNHzZwx_LSoozFQymQoCoi/view" target="_blank" rel="noopener">View resume ↗</a>
+            <a class="btn" href="#agent-input" id="ask-cta">Ask my agent ↓</a>
+            <a class="btn btn-ghost" href="https://github.com/manorjn" rel="me">GitHub ↗</a>
           </div>
+          <dl class="metrics">
+            <div><dt>experience</dt><dd>4+ yrs</dd></div>
+            <div><dt>fuel stations on Oilex</dt><dd>~500</dd></div>
+            <div><dt>CRM leads / day</dt><dd>~1,000</dd></div>
+            <div><dt>products shipped end-to-end</dt><dd>5+</dd></div>
+          </dl>
+        </div>
 
-          <div class="about-details">
+        <!-- Agent terminal -->
+        <div class="term" aria-labelledby="term-title">
+          <div class="term-bar">
+            <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="term-title mono" id="term-title">portfolio-agent — zsh</span>
+            <span class="badge mono" title="Answers come from a local script, not a language model">scripted · offline</span>
+          </div>
+          <div class="term-body mono" id="term-out" role="log" aria-live="polite" aria-label="Agent output"></div>
+          <form class="term-input mono" id="term-form" autocomplete="off">
+            <label for="agent-input"><span class="prompt" aria-hidden="true">❯</span><span class="sr">Ask the portfolio agent</span></label>
+            <input id="agent-input" name="q" type="text" placeholder="ask anything · try 'help'" spellcheck="false" />
+          </form>
+          <div class="chips" id="term-chips" aria-label="Suggested questions">
+            <button type="button" data-q="what do you build?">what do you build?</button>
+            <button type="button" data-q="tell me about oilex">tell me about oilex</button>
+            <button type="button" data-q="stack">stack</button>
+            <button type="button" data-q="why hire you?">why hire you?</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EXPERIENCE ============ -->
+      <section class="section wrap" id="work" aria-labelledby="work-title">
+        <header class="sec-head">
+          <p class="eyebrow mono">01 · run log</p>
+          <h2 id="work-title">Experience</h2>
+        </header>
+
+        <ol class="trace">
+          <li class="step live">
+            <div class="step-meta mono"><span class="ok">● running</span><time>May 2026 — now</time></div>
+            <h3>Software Developer · <span>MMI Softwares Pvt. Ltd.</span></h3>
             <ul>
-              <li id="1st-li" class="txt-dark">
-                HTML CSS & JavaScript,PHP,React
-              </li>
-              <li id="2nd-li" class="txt-dark">Python, Java, C++</li>
-              <li id="3rd-li" class="txt-dark">DBMS, SQL, Oracle, MongoDB</li>
-              <!-- <li id="4th-li">Some Work Remain</li> -->
+              <li>Develop <strong>Oilex</strong>, a petrol station management ERP onboarded by <strong>~500 fuel stations</strong>, with Hono, Next.js, TypeScript, Tailwind CSS and shadcn/ui.</li>
+              <li>Build a <strong>Real Estate CRM</strong> that captures <strong>~1,000 leads/day</strong> from multiple social platforms and routes them into the sales pipeline.</li>
+              <li>Containerised the platform into three Docker images (API, web, database) for identical dev and prod environments.</li>
+              <li>Provision infrastructure as code with Terraform; deploy to Cloudflare.</li>
             </ul>
-          </div>
+            <p class="tags mono">hono · next.js · docker · terraform · cloudflare</p>
+          </li>
+          <li class="step">
+            <div class="step-meta mono"><span class="done">✓ exit 0</span><time>Jul 2024 — Apr 2026</time></div>
+            <h3>Software Developer · <span>OCB Cakes Pvt. Ltd.</span> <em>Patna</em></h3>
+            <ul>
+              <li>Delivered the full product suite end to end: REST API, customer web app, mobile app, admin panel and desktop POS.</li>
+              <li>Ran production on AWS (EC2, S3, CloudFront) with Cloudflare for DNS and CDN.</li>
+              <li>Integrated Razorpay payments and JWT-based auth for online ordering.</li>
+            </ul>
+            <p class="tags mono">next.js · node.js · postgresql · sqlite · aws</p>
+          </li>
+          <li class="step">
+            <div class="step-meta mono"><span class="done">✓ exit 0</span><time>Jan 2024 — Jun 2024</time></div>
+            <h3>Software Developer · <span>GrowYT Pvt. Ltd.</span> <em>Bhubaneswar</em></h3>
+            <ul>
+              <li>Built full-stack apps across Shrimp Digital Card, DryYO, Gips EDU and Farmonks.</li>
+              <li>Implemented authentication, role-based access control and session management with NestJS and JWT.</li>
+            </ul>
+            <p class="tags mono">nestjs · next.js · postgresql</p>
+          </li>
+          <li class="step">
+            <div class="step-meta mono"><span class="done">✓ exit 0</span><time>Apr 2022 — Dec 2023</time></div>
+            <h3>Full Stack Developer · <span>Landmine Soft Pvt. Ltd.</span> <em>Hyderabad</em></h3>
+            <ul>
+              <li>Built a car rental platform end to end: frontend, backend and companion mobile app.</li>
+              <li>Developed a tradeline platform (React, TypeScript, MongoDB) with role-based auth across user and admin panels.</li>
+            </ul>
+            <p class="tags mono">react · typescript · mongodb</p>
+          </li>
+        </ol>
+      </section>
 
-          <div class="socal-media-links">
-            <a
-              href="https://github.com/Manoranjan111"
-              class="fa-brands fa-github fa-2x"
-            ></a>
-            <a
-              href="https://www.linkedin.com/in/manoranjan01"
-              class="fa-brands fa-linkedin fa-2x"
-            ></a>
-            <a href="./twitter.html" class="fa-brands fa-twitter fa-3x"></a>
-            <a
-              href="https://instagram.com/_k.a.n.a.n?igshid=ZDdkNTZiNTM="
-              class="fa-brands fa-instagram fa-2x"
-            ></a>
-          </div>
+      <!-- ============ PROJECTS ============ -->
+      <section class="section wrap" id="projects" aria-labelledby="projects-title">
+        <header class="sec-head">
+          <p class="eyebrow mono">02 · artifacts</p>
+          <h2 id="projects-title">Selected projects</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card feature">
+            <p class="card-kind mono">ERP · production</p>
+            <h3>Oilex</h3>
+            <p>Petrol station management ERP covering day-to-day station operations, onboarded by ~500 fuel stations.</p>
+            <p class="stat mono"><b>~500</b> stations</p>
+            <p class="tags mono">hono · next.js · typescript · shadcn/ui · docker · terraform</p>
+          </article>
+
+          <article class="card feature">
+            <p class="card-kind mono">CRM · pipeline automation</p>
+            <h3>Real Estate CRM</h3>
+            <p>Automatically ingests leads from multiple social media platforms and processes them into the sales pipeline.</p>
+            <p class="stat mono"><b>~1,000</b> leads / day</p>
+            <p class="tags mono">typescript · node.js · cloudflare</p>
+          </article>
+
+          <article class="card">
+            <p class="card-kind mono">E-commerce · web + mobile</p>
+            <h3><a href="https://onlinecakebhejo.com" rel="noopener">onlinecakebhejo.com ↗</a></h3>
+            <p>Backend for online ordering and delivery, secured with JWT and AES-256, with Razorpay payments and media on S3 + CloudFront.</p>
+            <p class="tags mono">next.js · express · postgresql · razorpay · aws</p>
+          </article>
+
+          <article class="card">
+            <p class="card-kind mono">Desktop · offline-first</p>
+            <h3>OCB POS</h3>
+            <p>Billing that keeps working offline on local SQLite and syncs when connectivity returns, with real-time notifications and secure Electron IPC.</p>
+            <p class="tags mono">electron · vite · sqlite · prisma · socket.io</p>
+          </article>
+
+          <article class="card">
+            <p class="card-kind mono">Agritech · team lead</p>
+            <h3>Shrimp Digital Card</h3>
+            <p>Tracks shrimp farmers' ponds, manages loans and enables supply-chain traceability. Led the team, assigned tasks and coordinated milestones.</p>
+            <p class="tags mono">nestjs · next.js · postgresql · prisma</p>
+          </article>
         </div>
-      </div>
-    </section>
-    <section>
-      <div class="project-section-heading m-width">
-        <h1 class="section-heading txt-dark">Projects</h1>
-      </div>
+        <p class="more mono"><a href="https://github.com/manorjn?tab=repositories" rel="me">→ older experiments and side projects on GitHub</a></p>
+      </section>
 
-      <div class="m-width projectContainer">
-        <!-- ##############PROJECT 1 ####################################### -->
-        <div class="project project1">
-          <div class="img">
-            <img
-              src="./img/Project_1.jpg"
-              alt="Hotel Management System image"
-            />
-          </div>
-          <div class="bg-text project-txt">
-            <h1>Hotel Management System</h1>
-            <p>
-              The project, Hotel Management System is a web-based application
-              that allows the hotel manager to handle all hotel activities
-              online.
-            </p>
-          </div>
-
-          <div class="project-media">
-            <a
-              target="_blank"
-              href="https://github.com/Manoranjan111/Hotel-management-system"
-              class="fa-brands fa-github fa-2x"
-            ></a>
-            <a
-              target="_blank"
-              href="https://www.linkedin.com/in/manoranjan01"
-              class="fa-solid fa-globe fa-2x"
-            ></a>
-          </div>
+      <!-- ============ STACK ============ -->
+      <section class="section wrap" id="stack" aria-labelledby="stack-title">
+        <header class="sec-head">
+          <p class="eyebrow mono">03 · tools available</p>
+          <h2 id="stack-title">Stack</h2>
+        </header>
+        <div class="stack">
+          <div><h3 class="mono">languages</h3><ul><li>TypeScript</li><li>JavaScript</li><li>SQL</li></ul></div>
+          <div><h3 class="mono">backend</h3><ul><li>Node.js</li><li>Hono</li><li>NestJS</li><li>Express</li><li>REST</li><li>JWT</li><li>Socket.IO</li><li>Prisma</li></ul></div>
+          <div><h3 class="mono">frontend</h3><ul><li>Next.js</li><li>React</li><li>React Native</li><li>Tailwind CSS</li><li>shadcn/ui</li><li>Electron</li><li>Vite</li></ul></div>
+          <div><h3 class="mono">data</h3><ul><li>PostgreSQL</li><li>MongoDB</li><li>SQLite</li></ul></div>
+          <div><h3 class="mono">cloud &amp; devops</h3><ul><li>Cloudflare</li><li>AWS EC2 · S3 · CloudFront</li><li>Docker</li><li>Terraform</li></ul></div>
+          <div><h3 class="mono">daily drivers</h3><ul><li>Git &amp; GitHub</li><li>VS Code</li><li>Cursor</li></ul></div>
         </div>
-        <!-- ######################PROJECT 2 ################################## -->
-        <div class="project project2">
-          <div class="img">
-            <img src="./img/Project_2.png" alt="Tic Tac Toe Game image" />
-          </div>
-          <div class="bg-text project-txt">
-            <h1>Tic Tac Toe Game</h1>
-            <p>
-              Each player picks one word in turn and to win, a player must
-              select three words with the same letter. The words may be plotted
-              on a tic-tac-toe grid in such a way that a three-in-a-row line
-              wins.
-            </p>
-          </div>
-          <div class="project-media">
-            <a
-              target="_blank"
-              href="https://github.com/Manoranjan111/Tic-Tac-Toe-Game"
-              class="fa-brands fa-github fa-2x"
-            ></a>
-            <a
-              target="_blank"
-              href="https://tictactoe-game.manoranjan111.repl.co/"
-              class="fa-solid fa-globe fa-2x"
-            ></a>
-          </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section wrap about" id="about" aria-labelledby="about-title">
+        <img
+          class="portrait"
+          src="./img/manoranjan.webp"
+          width="560"
+          height="560"
+          loading="lazy"
+          decoding="async"
+          alt="Manoranjan Kumar working at a laptop"
+        />
+        <div>
+          <header class="sec-head">
+            <p class="eyebrow mono">04 · context</p>
+            <h2 id="about-title">About</h2>
+          </header>
+          <p>
+            I like owning a product from the database schema to the deploy pipeline. Over four years I've shipped
+            APIs, web apps, mobile apps, admin panels and an Electron POS, mostly for businesses where downtime
+            means a counter can't bill a customer.
+          </p>
+          <p>
+            Today I work with AI coding agents as part of my daily loop: scoping, reviewing and testing what they
+            write, while I stay accountable for architecture, data and production.
+          </p>
+          <dl class="edu">
+            <div><dt>MCA · KIIT University, Bhubaneswar</dt><dd class="mono">2024 · GPA 8.19</dd></div>
+            <div><dt>BCA · University of Technology, Jaipur</dt><dd class="mono">2022 · GPA 7.23</dd></div>
+          </dl>
         </div>
-        <!-- ########################PROJECT 3 ################################## -->
-        <div class="project project3">
-          <div class="img">
-            <img src="./img/Project_3.png" alt="Sanke Game image" />
-          </div>
-          <div class="bg-text project-txt">
-            <h1>Sanke Game</h1>
-            <p>
-              Snake Game this game player paly the game using up down left and
-              right arrow key and we store their high marks in local storage.
-            </p>
-          </div>
-          <div class="project-media">
-            <a
-              target="_blank"
-              href="https://github.com/Manoranjan111"
-              class="fa-brands fa-github fa-2x"
-            ></a>
-            <a
-              target="_blank"
-              href="https://snake-game.manoranjan111.repl.co/"
-              class="fa-solid fa-globe fa-2x"
-            ></a>
-          </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow mono">05 · handoff</p>
+        <h2 id="contact-title">Let's build something that ships.</h2>
+        <p class="lede">Open to full-stack roles and product engineering work. Email is the fastest way to reach me.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="mailto:manoranjankumar8051@gmail.com">manoranjankumar8051@gmail.com</a>
+          <button class="btn" type="button" id="copy-email" data-email="manoranjankumar8051@gmail.com">Copy email</button>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/manoranjan01" rel="me">LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/manorjn" rel="me">GitHub ↗</a>
         </div>
-      </div>
+        <p class="toast mono" id="toast" role="status" aria-live="polite"></p>
+      </section>
+    </main>
 
-      <div class="m-width projectContainer">
-        <!-- ####################PROJECT 4 #############################  -->
-        <div class="project project4">
-          <div class="img">
-            <img src="./img/Project_4.png" alt="Analog Clock image" />
-          </div>
-          <div class="bg-text project-txt">
-            <h1>Analog Clock</h1>
-            <p>
-              This is a simple analog clock project implemented using HTML, CSS,
-              and JavaScript. It displays the current time with hour, minute,
-              and second hands on an analog clock face.
-            </p>
-          </div>
-
-          <div class="project-media">
-            <a
-              target="_blank"
-              href="https://github.com/Manoranjan111/Analog-Clock"
-              class="fa-brands fa-github fa-2x"
-            ></a>
-            <a
-              target="_blank"
-              href="https://analog-clock.manoranjan111.repl.co/"
-              class="fa-solid fa-globe fa-2x"
-            ></a>
-          </div>
-        </div>
-        <!-- #######################PROJECT 5 ###########################  -->
-        <div class="project project5">
-          <div class="img">
-            <img src="./img/Project_5.png" alt="Ludo Game Image" />
-          </div>
-          <div class="bg-text project-txt">
-            <h1>Ludo Game</h1>
-            <p>
-              Ludo Game is a digital adaptation of the classic board game that
-              brings the joy of rolling dice and racing tokens to your computer
-              screen. This web-based version of Ludo is implemented using HTML,
-              CSS, and JavaScript.
-            </p>
-          </div>
-          <div class="project-media">
-            <a
-              target="_blank"
-              href="https://github.com/Manoranjan111/Ludo/"
-              class="fa-brands fa-github fa-2x"
-            ></a>
-            <a
-              target="_blank"
-              href="https://github.com/Manoranjan111/Ludo/"
-              class="fa-solid fa-globe fa-2x"
-            ></a>
-          </div>
-        </div>
-        <!-- ########################PROJECT 6 #################################  -->
-        <div class="project project6">
-          <div class="img"><img src="./img/Project_6.png" alt="" /></div>
-          <div class="bg-text project-txt">
-            <h1>Text Conveter</h1>
-            <p>
-              Welcome to the Text-Converter App.This project is built using
-              React and is designed to provide text manipulation
-              functionalities.
-            </p>
-          </div>
-          <div class="project-media">
-            <a
-              target="_blank"
-              href="https://github.com/Manoranjan111/Text_Conveter"
-              class="fa-brands fa-github fa-2x"
-            ></a>
-            <a target="_blank" href="#" class="fa-solid fa-globe fa-2x"></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ###################### CONTACT FORM ######################### -->
-    <section class="contact text-light m-width" id="contactUs">
-      <div class="container">
-        <div class="contact-wrapper">
-          <div class="contact-box first-col">
-            <div class="email">
-              <i class="fa-solid fa-envelope fa-3x text-red"></i>
-              <h2 class="email text-gray">Email</h2>
-              <p class="text-gray">manoranjankumar8051@gmail.com</p>
-            </div>
-
-            <div class="call">
-              <i class="fas fa-phone-square-alt fa-3x text-red"></i>
-              <h2 class="call text-gray">Call</h2>
-              <p class="text-gray">8051681139</p>
-            </div>
-
-            <div class="img">
-              <img src="./img/company-img.jpg" alt="Image" />
-            </div>
-          </div>
-
-          <form name="contact" method="POST" data-netlify="true" class="form">
-            <h1 class="lg-heading text-red">Contact Us</h1>
-            <p class="text-gray">
-              Get in touch effortlessly through our user-friendly contact form.
-              Share your details and message, and we'll promptly respond to your
-              inquiry. Your communication matters to us!
-            </p>
-
-            <div class="form-group">
-              <label for="name" class="text-black">Name</label>
-              <input type="text" name="name" id="name" required />
-            </div>
-            <div class="form-group">
-              <label for="email" class="text-black">Email</label>
-              <input type="email" name="email" id="email" required />
-            </div>
-            <div class="form-group">
-              <label for="usertext" class="text-black">message</label>
-              <textarea name="message" id="message" required></textarea>
-            </div>
-            <button type="submit" class="btn btn-secondary">Submit</button>
-          </form> 
-        </div>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div class="socal-media-links">
-        <a
-          target="_blank"
-          href="https://github.com/Manoranjan111"
-          class="fa-brands fa-github fa-2x"
-        ></a>
-        <a
-          target="_blank"
-          href="https://www.linkedin.com/in/manoranjan01"
-          class="fa-brands fa-linkedin fa-2x"
-        ></a>
-        <a href="./twitter.html" class="fa-brands fa-twitter fa-3x"></a>
-        <a
-          target="_blank"
-          href="https://instagram.com/_k.a.n.a.n?igshid=ZDdkNTZiNTM="
-          class="fa-brands fa-instagram fa-2x"
-        ></a>
-      </div>
-      <div class="copyright">
-        <p>
-          Copyright (c) 2023
-          <a href="https://www.linkedin.com/in/manoranjan01">Manoranjan</a> All
-          Right Reseved
-        </p>
-      </div>
+    <footer class="footer wrap mono">
+      <p>© <span id="year">2026</span> Manoranjan Kumar</p>
+      <p>agent-readable: <a href="./llms.txt">/llms.txt</a> · <a href="./resume.md">/resume.md</a></p>
     </footer>
-    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
 
-    <script>
-      var typed = new Typed("#element", {
-        strings: [
-          "MEARN Stack",
-          "Developer",
-          "MEAN Stack",
-          "Developer",
-          "MEARN Stack",
-          "Developer",
-          "MEAN Stack",
-          "Developer",
-          "MEARN Stack",
-          "Developer",
-          "MEAN Stack",
-          "Developer",
-          "MEARN Stack",
-          "Developer",
-          "MEAN Stack",
-          "Developer",
-        ],
-        typeSpeed: 80,
-      });
-    </script>
-    <script src="./script.js"></script>
-    <!-- <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe"
-      crossorigin="anonymous"
-    ></script> -->
+    <!-- Command palette -->
+    <dialog class="palette" id="palette" aria-label="Command palette">
+      <form method="dialog" class="palette-inner">
+        <input id="palette-q" class="mono" type="text" placeholder="Type a command or section…" aria-label="Search commands" aria-controls="palette-list" autocomplete="off" />
+        <ul id="palette-list" role="listbox" aria-label="Commands"></ul>
+        <p class="palette-hint mono">↑↓ navigate · ↵ run · esc close</p>
+      </form>
+    </dialog>
+
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
   </body>
 </html>

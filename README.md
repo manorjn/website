@@ -1,45 +1,26 @@
-Welcome to my portfolio website! This repository showcases my skills, projects, and experiences as a MANORANJAN KUMAR. The website is designed to provide an overview of my work and to help you learn more about my background and expertise.
+# Manoranjan Kumar — Portfolio
 
-Table of Contents
-Introduction
-Features
-Technologies Used
-Usage
-Screenshots
-Contributing
-License
-Contact
-Introduction
-This portfolio website serves as a platform to display my projects, achievements, and skills. It's intended to showcase my capabilities and provide a glimpse into my journey as a Web Developer professional.
+Live: https://manorjn.github.io/website/
 
-Features
-Detailed project descriptions
-Contact form for reaching out
-Responsive design for various devices
-Smooth animations and user-friendly interface
-Technologies Used
-HTML5
-CSS3 (including Flexbox and Grid)
-JavaScript
-Usage
-To access my portfolio website, simply visit https://manoranjan111.github.io/Website/. The website is designed to be user-friendly, allowing you to easily navigate through different sections and learn more about me and my work.
+A static, dependency-free developer portfolio with an "agentic" twist:
 
-Screenshots
+- **Scripted agent terminal** in the hero. Ask it about projects, stack or experience. It runs locally from `js/data.js`. There's no LLM, no API key, and nothing leaves the browser.
+- **⌘K / Ctrl+K command palette** for navigating, copying the email, opening the resume or asking the agent.
+- **Agent-readable files**: `llms.txt` (per [llmstxt.org](https://llmstxt.org/)), `resume.md`, and schema.org `ProfilePage`/`Person` JSON-LD in `index.html`.
+- **Accessible motion**: animations only run when the visitor has not asked for reduced motion; the terminal is a polite `role="log"` region and streamed text is announced once.
 
-<img width="932" alt="Screenshot 2023-08-12 123318" src="https://github.com/Manoranjan111/Website/assets/95931051/f4217ed3-4474-4dc4-ad64-bc271cd5a8d2">
-<img width="932" alt="Screenshot 2023-08-12 123350" src="https://github.com/Manoranjan111/Website/assets/95931051/c7bb1ac0-8332-437a-8c6f-214f3e546a0e">
-<img width="895" alt="Screenshot 2023-08-12 123407" src="https://github.com/Manoranjan111/Website/assets/95931051/d740187b-efce-4251-9e97-d69635eccaf8">
-<img width="914" alt="Screenshot 2023-08-12 123425" src="https://github.com/Manoranjan111/Website/assets/95931051/49acd203-03f0-4e63-8cda-222f19b344be">
+## Structure
 
-Contributing
-I appreciate any feedback or suggestions you may have for improving my portfolio website. If you encounter any issues or have ideas for enhancements, please feel free to submit an issue or create a pull request.
+```
+index.html        page markup + JSON-LD + meta
+css/style.css     design tokens (dark default, light via prefers-color-scheme)
+js/data.js        profile + agent intents (edit this to change answers)
+js/main.js        terminal, command palette, copy-email, scroll reveal
+llms.txt          summary for AI agents
+resume.md / .pdf  resume in Markdown and PDF
+docs/research/    research notes behind the design decisions
+```
 
-License
-This project is licensed under the MIT License.
+## Run locally
 
-Contact
-You can reach me via email at manoranjankumar8051@gmail.com]. Feel free to connect with me on LinkedIn as well.
-
-Thank you for visiting my portfolio website!
-
-Please replace the placeholders (such as Manoranjan Kumar, Web Developer, [HTML CSS JavaScript],https://manoranjan111.github.io/Website/ etc.) with the appropriate information. Additionally, consider adding more sections or modifying the content to best reflect your portfolio website and its features.
+Any static server works, for example `npx http-server -p 8080` and then open http://localhost:8080.
